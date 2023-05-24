@@ -1,5 +1,5 @@
 Welcome to the ruby_concepts wiki!
 
 
-[Delete Command Quickly](wiki/Delete-Command-Quickly)\
+[Arrays-in-Ruby](wiki/Arrays-in-Ruby)\
 [Delete Command Quickly](wiki/Delete-Command-Quickly)\
