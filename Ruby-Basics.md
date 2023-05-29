@@ -7,7 +7,7 @@ IRB is the short form of "Interactive Ruby". irb is basically a Ruby module(tool
 
 To open irb in the terminal, you just need to type the rib as shown in the below example.
 
-<pre>
+´´´ruby
 Paikers-MBP $ irb
 3.0.0 :001 >
 3.0.0 :002 > name = "Hello Ruby!"
@@ -15,7 +15,7 @@ Paikers-MBP $ irb
 3.0.0 :003 > name.length
  => 11
 3.0.0 :004 >
-</pre>
+´´´
 
 
 ### Let's talk about objects and methods
