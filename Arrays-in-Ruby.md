@@ -58,17 +58,25 @@ Let's take another example to get the last value in the given array.
 
 ### Growing Arrays
 
-Arrays are not of fixed size in Ruby like other programming languages. You can add objects of any type into it along with the numbers.
+In Ruby, arrays are not of fixed size like in some other programming languages. They can dynamically expand or shrink as needed. Additionally, arrays in Ruby can store objects of any type, including numbers and other data types.
 
-Appending string "Hello" to an array using the << (append) function.
-
-```ruby
-[1, 2, 3, 4, 5] << "Hello"
-```
-
-You can also use the push method to add element to an array like below.
+To append the string "Hello" to an array, you can use the << (append) operator. Here's an example:
 
 ```ruby
-[1, 2, 3, 4, 5].push("Hello")
+array = [1, 2, 3, 4, 5]
+array << "Hello"
 ```
+
+After executing this code, the array will contain the elements [1, 2, 3, 4, 5, "Hello"].
+
+Alternatively, you can use the push method to add an element to an array. Here's an example:
+
+```ruby
+array = [1, 2, 3, 4, 5]
+array.push("Hello")
+```
+
+After executing this code, the array will also contain the elements [1, 2, 3, 4, 5, "Hello"].
+
+Both the << operator and the push method achieve the same result of adding an element to the end of the array.
 
