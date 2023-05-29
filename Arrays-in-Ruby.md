@@ -2,7 +2,7 @@
 
 Arrays can be crated in two ways.(Empty Array)
 
-```
+```ruby
 []
 Array.new
 ```
@@ -11,7 +11,7 @@ Array.new
 
 You can create an arrays with set of values like below.
 
-```
+```ruby
 [1,2,3,4,5]
 ```
 
@@ -19,7 +19,7 @@ You can create an arrays with set of values like below.
 
 So, below code is perfectly acceptable.
 
-```
+```ruby
 [1, "one", 2, "Tiger"]
 ```
 
@@ -27,12 +27,12 @@ So, below code is perfectly acceptable.
 
 Array in Ruby starts with index 0 like other programming languages.So, you can easily loop up for any value using the index as below.
 
-```
+```ruby
 [1, 2, 3, 4, 5][2]
 ```
 
 > To get the 5th element(value) in the given array 
-```
+```ruby
 [1, 2, 3, 4, 5, 6, 7][4]
 ```
 
@@ -43,7 +43,7 @@ In this case the value of index starts with -1 and goes on to the left decreasin
 
 In this code snippet we are looking up the value at 5th position from the right.
 
-```
+```ruby
 3.0.0 :001 >
 3.0.0 :002 > [1, 2, 3, 4, 5][-5]
  => 1
@@ -52,7 +52,7 @@ In this code snippet we are looking up the value at 5th position from the right.
 
 Let's take another example to get the last value in the given array.
 
-```
+```ruby
 [1, 2, 3, 4, 5]
 ```
 
@@ -62,13 +62,13 @@ Arrays are not of fixed size in Ruby like other programming languages. You can a
 
 Appending string "Hello" to an array using the << (append) function.
 
-```
+```ruby
 [1, 2, 3, 4, 5] << "Hello"
 ```
 
 You can also use the push method to add element to an array like below.
 
-```
+```ruby
 [1, 2, 3, 4, 5].push("Hello")
 ```
 
