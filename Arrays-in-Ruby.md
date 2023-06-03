@@ -80,3 +80,61 @@ After executing this code, the array will also contain the elements [1, 2, 3, 4,
 
 Both the << operator and the push method achieve the same result of adding an element to the end of the array.
 
+### Transforming Arrays
+
+If you want to transform all the elements of an array use the **map** method as below.
+
+```ruby
+[1, 2, 3, 4, 5].map { |i| i + 1 }
+```
+
+An example to multiply each element by 3
+```ruby
+[1, 2, 3, 4, 5].map { |item| item*3}
+```
+
+### Filtering in an Array
+
+If you want to filter some elements on the basis of some boolean condition, use the **select** method as below.
+
+```ruby
+# select even numbers
+[1,2,3,4,5,6].select {|number| number % 2 == 0}
+```
+
+An example to filter all the elements, which have length greater than 5.
+
+```ruby
+names = ['rock', 'paper', 'scissors', 'lizard', 'spock']
+# your code here
+names.select { |item| item.length > 5}
+```
+
+
+### Deleting elements in an Array
+
+To delete an item in the array use the below method.
+
+```ruby
+[1,3,5,4,6,7].delete 5
+```
+
+If you want to delete some elements on some condition basis. Use the delete_if method as below.
+
+```ruby
+[1,2,3,4,5,6,7].delete_if{|i| i < 4 }
+```
+
+An example to delete elements which are even numbers
+```ruby
+[1,2,3,4,5,6,7,8,9].delete_if{|num| num%2 == 0}
+```
+
+### Snake Case
+
+In ruby all the long method name is written using the underscore sign as below. This pattern is called snake casing.
+
+```ruby
+this_method_name_is_called_snake_casing
+```
+
