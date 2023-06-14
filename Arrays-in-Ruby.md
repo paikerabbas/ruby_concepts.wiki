@@ -138,3 +138,24 @@ In ruby all the long method name is written using the underscore sign as below. 
 this_method_name_is_called_snake_casing
 ```
 
+Loop an Array / Iterate an Array 
+
+In Ruby we generally use the each loop like below.
+
+```ruby
+array = [1, 2, 3, 4, 5]
+  array.each do |i|
+    puts i
+  end
+```
+
+
+```ruby
+def array_copy(source)
+  destination = []
+  source.each do |i|
+      destination << i if i<4
+  end
+  return destination
+end
+```
