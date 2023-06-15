@@ -25,11 +25,11 @@ And you will get the result as 5
 
 
 
-Arguments
+### Arguments in Ruby
 
 required -> optional -> variable -> keyword
 
-required argument
+### Required Argument
 
 required arguments is what you get by default.
 
@@ -48,7 +48,7 @@ write("shopping_list.txt", "bacon")
 ArgumentError: wrong number of arguments (2 for 3)
 ```
 
-Optional Arguments
+### Optional Arguments
 
 There are some optional arguments, for which you can skip it in the method call. Because its default value is given already like below.
 
@@ -64,7 +64,7 @@ write("my file.txt", "my data")
 write("my file.txt", "my data", X)
 ```
 
-Keyword Arguments
+### Keyword Arguments
 
 Till now you saw that you need to pass the arguments in the way they are defined in the method definition.
 But with the keyword arguments you can pass arguments in any sequence because they are passed like key:value pair like below.
@@ -80,7 +80,7 @@ you can call above method like this.
 write(data: 123, file: "test.txt")
 ```
 
-Variable Arguments
+### Variable Arguments
 
 If you want to take an unlimited amount of values, use variable arguments like below.
 
@@ -93,3 +93,4 @@ print_all(1, 2, 3, 4, 5)
 
 A variable argument is an array with all the values based to it.
 
+[Reference](https://www.rubyguides.com/2018/06/rubys-method-arguments/)
