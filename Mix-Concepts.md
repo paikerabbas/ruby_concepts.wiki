@@ -64,7 +64,7 @@ write("my file.txt", "my data")
 write("my file.txt", "my data", X)
 ```
 
-### Keyword Arguments
+### Keyword Arguments (Named Arguments)
 
 Till now you saw that you need to pass the arguments in the way they are defined in the method definition.
 But with the keyword arguments you can pass arguments in any sequence because they are passed like key:value pair like below.
