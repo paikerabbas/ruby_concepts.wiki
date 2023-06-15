@@ -20,4 +20,6 @@ sum_of_two_numbers(2, 3)
 
 And you will get the result as 5
 
+[Reference](http://ruby-for-beginners.rubymonstas.org/writing_methods/return_values.html)
+
 
