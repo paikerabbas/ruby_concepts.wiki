@@ -1,4 +1,4 @@
-Return in Ruby
+### Return in Ruby
 
 As the other programming language you need to write the return keyword to return result from the method. In ruby you don't need to specify the return keyword.
 
