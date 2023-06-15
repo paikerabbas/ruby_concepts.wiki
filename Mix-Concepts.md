@@ -23,3 +23,73 @@ And you will get the result as 5
 [Reference](http://ruby-for-beginners.rubymonstas.org/writing_methods/return_values.html)
 
 
+
+
+Arguments
+
+required -> optional -> variable -> keyword
+
+required argument
+
+required arguments is what you get by default.
+
+```ruby
+def write(file, data, mode)
+end
+
+write("cats.txt", "cats are cool!", "w")
+```
+
+if you done pass the exact argument, you will get the below error
+
+```ruby
+write("shopping_list.txt", "bacon")
+
+ArgumentError: wrong number of arguments (2 for 3)
+```
+
+Optional Arguments
+
+There are some optional arguments, for which you can skip it in the method call. Because its default value is given already like below.
+
+```ruby
+def write(file, data, mode = "w")
+end
+```
+
+You can call this method in below ways
+
+```ruby
+write("my file.txt", "my data")
+write("my file.txt", "my data", X)
+```
+
+Keyword Arguments
+
+Till now you saw that you need to pass the arguments in the way they are defined in the method definition.
+But with the keyword arguments you can pass arguments in any sequence because they are passed like key:value pair like below.
+
+```ruby
+def write(file:, data:, mode: "ascii")
+end
+```
+
+you can call above method like this.
+
+```ruby
+write(data: 123, file: "test.txt")
+```
+
+Variable Arguments
+
+If you want to take an unlimited amount of values, use variable arguments like below.
+
+```ruby
+def print_all(*args)
+end
+
+print_all(1, 2, 3, 4, 5)
+```
+
+A variable argument is an array with all the values based to it.
+
