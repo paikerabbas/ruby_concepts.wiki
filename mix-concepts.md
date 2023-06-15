@@ -7,7 +7,7 @@ Any expression which is written in the last line inside the method, will be retu
 Lets see in the below example.
 
 ```ruby
-def sum_of_two_numbers num1 num2
+def sum_of_two_numbers num1, num2
   sum = num1 + num2
 end
 ```
@@ -15,7 +15,7 @@ end
 So in this example, we are not using the return keyword. But this method will return the sum of both the numbers.
 
 ```ruby
-puts sum_of_two_numbers(2, 3)
+sum_of_two_numbers(2, 3)
 ```
 
 And you will get the result as 5
