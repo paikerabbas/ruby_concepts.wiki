@@ -5,5 +5,5 @@ This is the table for the topics
 [Hashes in Ruby](wiki/Hashes-in-Ruby)\
 [Arrays in Ruby](wiki/Arrays-in-Ruby)\
 [Mix Concepts](wiki/mix-concepts)\
-[Classes in Ruby](wiki/Classes-in-Ruby)\
+[Classes in Ruby](wiki/Classes-in-Ruby)
 
