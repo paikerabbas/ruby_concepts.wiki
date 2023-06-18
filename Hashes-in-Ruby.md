@@ -106,3 +106,15 @@ In this form, an array containing arrays of key-value pairs is provided as a sin
 normal = Hash[[[:name, "John"], [:age, 25]]]
 ```
 
+Another example as below.
+
+```ruby
+def artax
+  a = [:punch, 0]
+  b = [:kick, 72]
+  c = [:stops_bullets_with_hands, false]
+  key_value_pairs = [a, b, c]
+  Hash[key_value_pairs]
+end
+p artax
+```
