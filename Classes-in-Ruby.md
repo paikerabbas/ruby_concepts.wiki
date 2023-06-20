@@ -51,7 +51,7 @@ You can create an instance of that class by calling the new keyword.
 Object.new
 ```
 
-Create a Class
+### Create a Class
 
 You can Crete a class in Ruby like below.
 
