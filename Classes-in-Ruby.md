@@ -50,3 +50,38 @@ You can create an instance of that class by calling the new keyword.
 ```ruby
 Object.new
 ```
+
+Create a Class
+
+You can Crete a class in Ruby like below.
+
+```ruby
+class Rectangle
+  def initialize(length, breadth)
+    @length = length
+    @breadth = breadth
+  end
+
+  def perimeter
+    2 * (@length + @breadth)
+  end
+end
+```
+
+to instantiate this you need to invoke as below.
+
+```ruby
+
+# Create an object of the Rectangle class
+rectangle = Rectangle.new(5, 10)
+
+# Call the perimeter method
+perimeter = rectangle.perimeter
+
+# Output the result
+puts "Perimeter: #{perimeter}"
+
+```
+
+The keyword def is what we use to create a method called perimeter. You will observe that Ruby follows a two-space indentation convention and sections of code are typically closed using the keyword end.
+
